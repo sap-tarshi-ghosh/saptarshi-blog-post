@@ -1,1 +1,1 @@
-# saptarshi-blog-post
+# saptarshi-blog-posts
