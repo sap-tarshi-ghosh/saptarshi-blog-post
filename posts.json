@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "first-post",
+    "title": "Getting Started with Image Processing",
+    "date": "2026-02-14",
+    "tags": ["Image Processing", "Computer Vision"],
+    "cover": "covers/cover1.png"
+  },
+  {
+    "slug": "ml-research",
+    "title": "Why I Enjoy Machine Learning Research",
+    "date": "2026-02-15",
+    "tags": ["ML", "Research"],
+    "cover": "covers/cover2.png"
+  }
+]
